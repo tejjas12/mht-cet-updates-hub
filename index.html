@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MHT-CET 2026 Official Updates Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>MHT-CET 2026 <span>Updates Hub</span></h1>
+        <p>Maharashtra Common Entrance Test | PCM & PCB Groups</p>
+    </header>
+
+    <main>
+        <div id="status-banner">
+            <span id="verificationStatus">✅ Connecting to cetcell.mahacet.org...</span>
+        </div>
+        
+        <button id="refresh-button">🔄 Force Refresh Now</button>
+        
+        <div class="auto-status">
+            Auto-refresh in: <span id="countdown">5:00</span>
+        </div>
+        
+        <div id="status-message">Status: Initializing...</div>
+
+        <section class="stats-row" aria-label="Live Metrics">
+            <div class="stat-item">
+                <div class="stat-number" id="updateCount">0</div>
+                <div>Notices Found</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">Verified</div>
+                <div>Official Source</div>
+            </div>
+        </section>
+
+        <section id="notices-section">
+            <input 
+                id="searchInput" 
+                type="text" 
+                placeholder="🔍 Search notices by keywords (e.g., PCM, Result)..."
+                aria-label="Search notices"
+            >
+            
+            <h2>Latest MHT-CET Announcements</h2>
+            
+            <div id="notices-list"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 MHT-CET Information Hub | Data source: cetcell.mahacet.org</p>
+    </footer>
+
+    <button id="topBtn" title="Go to top" aria-label="Scroll to top">▲</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
